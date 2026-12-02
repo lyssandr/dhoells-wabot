@@ -14,6 +14,7 @@ const readline = require("readline");
 const config = require("./config");
 const { handleMessage } = require("./src/handlers/messageHandler");
 const { getFormattedTime } = require("./src/utils/timeHelper");
+const { nextReconnectDelay } = require("./src/utils/reconnect");
 const { startNotificationService } = require("./src/services/notificationService");
 const { startDreamService } = require("./src/services/dreamService");
 const { startImageService } = require("./src/services/imageService");
@@ -22,6 +23,12 @@ const { startChatService } = require("./src/services/chatService");
 
 const startTime = Date.now();
 const logger = pino({ level: "fatal" });
+
+// Reconnect: hitung percobaan + timer yang sedang menunggu, supaya
+// reconnect yang bertubi-tubi tidak menumpuk socket dan interval.
+// reconnectAttempts di-reset tiap koneksi berhasil (connection open).
+let reconnectAttempts = 0;
+let reconnectTimer = null;
 
 // PROBE SOUND STICKER (25 Nov 2026, sementara): rekam struktur pesan stiker masuk
 // untuk membedah format stiker bersuara WhatsApp. HAPUS setelah format ketemu.
@@ -190,7 +197,14 @@ async function startBot() {
       console.log(`\n⚠️ Koneksi terputus (Status: ${reasonCode}). Mencoba menghubungkan kembali: ${shouldReconnect}`);
 
       if (shouldReconnect) {
-        setTimeout(() => startBot(), 3000);
+        if (reconnectTimer) return;
+        reconnectAttempts += 1;
+        const delay = nextReconnectDelay(reconnectAttempts);
+        console.log(`Mencoba menghubungkan kembali dalam ${delay / 1000} detik (percobaan ${reconnectAttempts})`);
+        reconnectTimer = setTimeout(() => {
+          reconnectTimer = null;
+          startBot();
+        }, delay);
       } else {
         console.log("❌ Sesi telah logout atau kedaluwarsa. Menghapus folder session dan silakan restart...");
         if (fs.existsSync(sessionPath)) {
@@ -199,6 +213,7 @@ async function startBot() {
         process.exit(1);
       }
     } else if (connection === "open") {
+      reconnectAttempts = 0;
       const timeInfo = getFormattedTime();
       console.log(`
   ╔═══════════════════════════════════════════════════════╗

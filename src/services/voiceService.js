@@ -17,6 +17,11 @@ const RES_DIR = path.join(__dirname, '..', 'database', 'voice-results');
 const POLL_MS = 5 * 1000; // cepat: cek tiap 5 detik (perintah Mas: super fast)
 const STALE_MS = 10 * 60 * 1000;
 
+// Disimpan supaya start ulang (mis. reconnect) mematikan interval lama
+// dulu, mengikuti pola notificationService. Tanpa ini tiap reconnect
+// menambah satu interval polling yang tidak pernah berhenti.
+let intervalTimer = null;
+
 function listFiles(dir, exts) {
   try {
     return fs.readdirSync(dir).filter((f) => exts.some((e) => f.endsWith(e)));
@@ -95,8 +100,9 @@ async function pollOnce(sock) {
 
 function startVoiceService(sock) {
   if (!sock) return;
+  if (intervalTimer) clearInterval(intervalTimer);
   console.log(`[VN] voice service aktif (poll ${POLL_MS / 1000} detik)`);
-  setInterval(() => {
+  intervalTimer = setInterval(() => {
     pollOnce(sock).catch((e) => console.log('[VN] poll error:', e.message));
   }, POLL_MS);
 }

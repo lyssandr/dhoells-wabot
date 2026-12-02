@@ -18,6 +18,11 @@ const POLL_MS = 10 * 1000;
 const STALE_MS = 10 * 60 * 1000;
 const IMAGE_EXTS = ['.jpg', '.jpeg', '.png'];
 
+// Disimpan supaya start ulang (mis. reconnect) mematikan interval lama
+// dulu, mengikuti pola notificationService. Tanpa ini tiap reconnect
+// menambah satu interval polling yang tidak pernah berhenti.
+let intervalTimer = null;
+
 function listFiles(dir, exts) {
   try {
     return fs.readdirSync(dir).filter((f) => exts.some((e) => f.endsWith(e)));
@@ -99,8 +104,9 @@ async function pollOnce(sock) {
 
 function startImageService(sock) {
   if (!sock) return;
+  if (intervalTimer) clearInterval(intervalTimer);
   console.log(`[GAMBAR] image service aktif (poll ${POLL_MS / 1000} detik)`);
-  setInterval(() => {
+  intervalTimer = setInterval(() => {
     pollOnce(sock).catch((e) => console.log('[GAMBAR] poll error:', e.message));
   }, POLL_MS);
 }
