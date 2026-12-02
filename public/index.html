@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claryn AI — Luxury WhatsApp Virtual Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d14;
+      --card-bg: rgba(22, 27, 44, 0.7);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --accent: #f472b6;
+      --accent-glow: rgba(244, 114, 182, 0.35);
+      --accent-purple: #c084fc;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --success: #34d399;
+      --gold: #fbbf24;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 16px 60px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Ambient background glows */
+    .glow-circle {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(120px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .glow-1 {
+      top: -100px;
+      left: 10%;
+      width: 450px;
+      height: 450px;
+      background: rgba(244, 114, 182, 0.15);
+    }
+    .glow-2 {
+      bottom: -100px;
+      right: 10%;
+      width: 500px;
+      height: 500px;
+      background: rgba(192, 132, 252, 0.12);
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    /* Header Profile Card */
+    .profile-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 28px;
+      padding: 32px;
+      backdrop-filter: blur(20px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 28px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .avatar-wrapper {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      margin-bottom: 18px;
+    }
+
+    .avatar-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid rgba(244, 114, 182, 0.8);
+      box-shadow: 0 0 25px var(--accent-glow);
+    }
+
+    .status-badge {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      background: #10b981;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 3px solid var(--bg);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+      70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    .bot-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      background: linear-gradient(135deg, #ffffff 30%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+    }
+
+    .bot-subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+
+    .tag {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Section Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      padding: 24px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(244, 114, 182, 0.3);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .card-icon {
+      width: 36px;
+      height: 36px;
+      background: rgba(244, 114, 182, 0.15);
+      color: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* Command Item */
+    .cmd-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cmd-item {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .cmd-item:hover {
+      background: rgba(244, 114, 182, 0.1);
+      border-color: rgba(244, 114, 182, 0.3);
+    }
+
+    .cmd-name {
+      font-family: 'Space Grotesk', monospace;
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .cmd-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .copy-btn {
+      font-size: 11px;
+      padding: 4px 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      color: #e2e8f0;
+      border: none;
+    }
+
+    /* Links List */
+    .link-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      text-decoration: none;
+      color: var(--text);
+      font-size: 13.5px;
+    }
+
+    .link-row:last-child {
+      border-bottom: none;
+    }
+
+    .link-row:hover span:first-child {
+      color: var(--accent);
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="glow-circle glow-1"></div>
+  <div class="glow-circle glow-2"></div>
+
+  <div class="container">
+    <!-- Profile Card -->
+    <div class="profile-card">
+      <div class="avatar-wrapper">
+        <img src="../assets/claryn.jpg" alt="Claryn Virtual Assistant" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80'">
+        <div class="status-badge" title="Online"></div>
+      </div>
+      <h1 class="bot-name">CLARYN</h1>
+      <p class="bot-subtitle">Intelligent Virtual Assistant • Universitas Gunadarma</p>
+      
+      <div class="meta-tags">
+        <div class="tag">⚡ Prefix: <strong>. (titik)</strong></div>
+        <div class="tag">🟢 Status: <strong>Online & Ready</strong></div>
+        <div class="tag">💬 Multi-Chat: <strong>PC & Grup</strong></div>
+        <div class="tag" id="live-clock">⏰ WIB: Loading...</div>
+      </div>
+
+      <!-- Music Player Bar -->
+      <div style="margin-top: 20px; display: flex; align-items: center; gap: 14px; background: rgba(244, 114, 182, 0.1); border: 1px solid rgba(244, 114, 182, 0.25); border-radius: 100px; padding: 8px 18px; width: 100%; max-width: 480px;">
+        <span style="font-size: 20px;">🎵</span>
+        <div style="flex: 1; text-align: left;">
+          <div style="font-size: 13px; font-weight: 600; color: #fff;">dj destination breakbeat (yapping.mp3)</div>
+          <div style="font-size: 11px; color: var(--text-muted);">Claryn Theme Soundtrack</div>
+        </div>
+        <audio id="theme-audio" src="../assets/yapping.mp3" preload="metadata"></audio>
+        <button id="play-btn" onclick="toggleAudio()" style="background: var(--accent); border: none; width: 34px; height: 34px; border-radius: 50%; color: #000; font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-weight: bold;">▶</button>
+      </div>
+    </div>
+
+    <!-- Commands Grid -->
+    <div class="grid">
+      <!-- Jadwal Kuliah -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-icon">📚</div>
+          <div class="card-title">Jadwal Perkuliahan</div>
+        </div>
+        <div class="cmd-list">
+          <div class="cmd-item" onclick="copyText('.jadwal')">
+            <div>
+              <div class="cmd-name">.jadwal</div>
+              <div class="cmd-desc">Pilihan navigasi jadwal</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+          <div class="cmd-item" onclick="copyText('.jadwal bigdata')">
+            <div>
+              <div class="cmd-name">.jadwal bigdata</div>
+              <div class="cmd-desc">Moda DGX vs Self Study</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+          <div class="cmd-item" onclick="copyText('.jadwal 2ia13')">
+            <div>
+              <div class="cmd-name">.jadwal 2ia13</div>
+              <div class="cmd-desc">Jadwal lengkap kelas 2IA13</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+          <div class="cmd-item" onclick="copyText('.jadwal 2ia14')">
+            <div>
+              <div class="cmd-name">.jadwal 2ia14</div>
+              <div class="cmd-desc">Jadwal lengkap kelas 2IA14</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+          <div class="cmd-item" onclick="copyText('.jadwal 2ia15')">
+            <div>
+              <div class="cmd-name">.jadwal 2ia15</div>
+              <div class="cmd-desc">Jadwal lengkap kelas 2IA15</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fitur Grup & Utilitas -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-icon">👥</div>
+          <div class="card-title">Fitur Grup & Utilitas</div>
+        </div>
+        <div class="cmd-list">
+          <div class="cmd-item" onclick="copyText('.tagall Info kuliah hari ini')">
+            <div>
+              <div class="cmd-name">.tagall &lt;pesan&gt;</div>
+              <div class="cmd-desc">Mention seluruh member grup</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+          <div class="cmd-item" onclick="copyText('.infogrup')">
+            <div>
+              <div class="cmd-name">.infogrup</div>
+              <div class="cmd-desc">Detail admin & anggota grup</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+          <div class="cmd-item" onclick="copyText('.')">
+            <div>
+              <div class="cmd-name">. (titik saja) / .menu</div>
+              <div class="cmd-desc">Buka menu bot di chat</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+          <div class="cmd-item" onclick="copyText('.ping')">
+            <div>
+              <div class="cmd-name">.ping</div>
+              <div class="cmd-desc">Cek respon server bot</div>
+            </div>
+            <button class="copy-btn">Salin</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Links Card -->
+    <div class="card" style="margin-bottom: 24px;">
+      <div class="card-header">
+        <div class="card-icon">🌐</div>
+        <div class="card-title">Portal Penting Gunadarma</div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px;">
+        <a class="link-row" href="https://v-class.gunadarma.ac.id" target="_blank">
+          <span>📖 V-Class Gunadarma</span>
+          <span>↗</span>
+        </a>
+        <a class="link-row" href="https://baak.gunadarma.ac.id" target="_blank">
+          <span>🏛️ BAAK Akademik & KRS</span>
+          <span>↗</span>
+        </a>
+        <a class="link-row" href="https://studentsite.gunadarma.ac.id" target="_blank">
+          <span>🎓 Studentsite</span>
+          <span>↗</span>
+        </a>
+        <a class="link-row" href="https://hypercomputation-hub.gunadarma.ac.id/fti" target="_blank">
+          <span>💻 Portal DGX A-100</span>
+          <span>↗</span>
+        </a>
+        <a class="link-row" href="https://library.gunadarma.ac.id" target="_blank">
+          <span>📚 Perpustakaan Digital</span>
+          <span>↗</span>
+        </a>
+        <a class="link-row" href="https://chat.whatsapp.com/FT5v66bOxOh9WLFTzUmY2Y?mode=ac_t" target="_blank">
+          <span>👥 Link Grup WhatsApp</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer">
+      ✨ Claryn AI • Virtual Assistant 2026 ✨
+    </div>
+  </div>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      const options = { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+      const timeStr = now.toLocaleTimeString('id-ID', options);
+      document.getElementById('live-clock').innerText = '⏰ WIB: ' + timeStr;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    function copyText(txt) {
+      navigator.clipboard.writeText(txt).then(() => {
+        alert('Perintah disalin: ' + txt);
+      });
+    }
+
+    const audio = document.getElementById('theme-audio');
+    const playBtn = document.getElementById('play-btn');
+
+    function toggleAudio() {
+      if (!audio) return;
+      if (audio.paused) {
+        audio.play().then(() => {
+          playBtn.innerText = '⏸';
+        }).catch((err) => {
+          console.log('Audio autoplay blocked or file not found', err);
+        });
+      } else {
+        audio.pause();
+        playBtn.innerText = '▶';
+      }
+    }
+
+    if (audio) {
+      audio.onended = () => {
+        playBtn.innerText = '▶';
+      };
+    }
+  </script>
+</body>
+</html>

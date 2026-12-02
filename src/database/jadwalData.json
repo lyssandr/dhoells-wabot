@@ -1,0 +1,1561 @@
+{
+ "semester": "Ganjil (PTA) 2026/2027",
+ "berlakuMulai": "05 Oct 2026",
+ "classes": {
+  "2IA13": [
+   {
+    "hari": "Senin",
+    "matkul": "Praktikum Struktur Data (SD)",
+    "waktu": "1/2",
+    "ruang": "Lab J1 (Online)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Senin",
+    "matkul": "Komputasi Big Data",
+    "waktu": "-",
+    "ruang": "UGTV",
+    "dosen": "TEAM TEACHING",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Selasa",
+    "matkul": "Matematika Informatika 3",
+    "waktu": "1/2/3",
+    "ruang": "J139",
+    "dosen": "MURNI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Selasa",
+    "matkul": "Matematika Lanjut 1",
+    "waktu": "4/5/6",
+    "ruang": "J139",
+    "dosen": "DEWI PUTRIE LESTARI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Rabu",
+    "matkul": "Struktur Data",
+    "waktu": "1/2/3",
+    "ruang": "J1115B",
+    "dosen": "ONNY MARLEEN",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Rabu",
+    "matkul": "Algoritma & Pemrograman 3",
+    "waktu": "5/6",
+    "ruang": "J159",
+    "dosen": "DEWI ANDRYANI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Praktikum Algoritma & Pemrograman 2A (PAP2A)",
+    "waktu": "1/2",
+    "ruang": "Lab J322 (Offline)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Praktikum Komputasi Big Data",
+    "waktu": "3/4",
+    "ruang": "Lab. J323",
+    "dosen": "TIM DOSEN",
+    "tipe": "Praktikum Big Data"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Praktikum Algoritma & Pemrograman 2B (PAP2B)",
+    "waktu": "7/8",
+    "ruang": "Lab J322 (Offline)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Pengantar Sains Data",
+    "waktu": "1/2",
+    "ruang": "J139",
+    "dosen": "FARAMITA DWITAMA",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Legal Aspek Produk TI&Komunikasi",
+    "waktu": "3/4",
+    "ruang": "J139",
+    "dosen": "DEWI SUPARWATI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Praktikum OSK (Periode I) / PSD (Periode II)",
+    "waktu": "9/10",
+    "ruang": "Lab J1 (Online)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "(I) OSK: 12 Okt 2026 | (II) PSD: 16 Nov 2026"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Statistika 1",
+    "waktu": "1/2/3",
+    "ruang": "J133A",
+    "dosen": "INTI MULYO ARTI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Organisasi Sistem Komputer",
+    "waktu": "4/5",
+    "ruang": "J133A",
+    "dosen": "PRITA EKASARI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Informatika Kesehatan",
+    "waktu": "7/8",
+    "ruang": "J133A",
+    "dosen": "EMELLIKA RAHMAYANA",
+    "tipe": "Teori"
+   }
+  ],
+  "2IA14": [
+   {
+    "hari": "Senin",
+    "matkul": "Komputasi Big Data",
+    "waktu": "-",
+    "ruang": "UGTV",
+    "dosen": "TEAM TEACHING",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Selasa",
+    "matkul": "Pengantar Sains Data",
+    "waktu": "1/2",
+    "ruang": "J1219",
+    "dosen": "FARAMITA DWITAMA",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Selasa",
+    "matkul": "Matematika Informatika 3",
+    "waktu": "4/5/6",
+    "ruang": "J1219",
+    "dosen": "NOLA MARINA",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Selasa",
+    "matkul": "Matematika Lanjut 1",
+    "waktu": "8/9/10",
+    "ruang": "J1512",
+    "dosen": "DEWI PUTRIE LESTARI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Rabu",
+    "matkul": "Praktikum Algoritma & Pemrograman 3A (PAP3A)",
+    "waktu": "3/4",
+    "ruang": "Lab J322 (Offline)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Rabu",
+    "matkul": "Praktikum Algoritma & Pemrograman 3B (PAP3B)",
+    "waktu": "7/8",
+    "ruang": "Lab J322 (Offline)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Legal Aspek Produk TI&Komunikasi",
+    "waktu": "2/3",
+    "ruang": "J1512",
+    "dosen": "NATALLIOS PETER SIPASULTA",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Statistika 1",
+    "waktu": "4/5/6",
+    "ruang": "J1512",
+    "dosen": "SUZANNA LAMRIA SIREGAR",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Struktur Data",
+    "waktu": "8/9/10",
+    "ruang": "J1512",
+    "dosen": "YENI SETIANI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Praktikum Struktur Data (SD)",
+    "waktu": "1/2",
+    "ruang": "Lab J1 (Online)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Praktikum Komputasi Big Data",
+    "waktu": "8/9",
+    "ruang": "Lab. J323",
+    "dosen": "TIM DOSEN",
+    "tipe": "Praktikum Big Data"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Organisasi Sistem Komputer",
+    "waktu": "1/2",
+    "ruang": "J1317",
+    "dosen": "PRITA EKASARI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Algoritma & Pemrograman 3",
+    "waktu": "3/4",
+    "ruang": "J1317",
+    "dosen": "FAHMI FATHULAH",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Informatika Kesehatan",
+    "waktu": "5/6",
+    "ruang": "J1317",
+    "dosen": "EMELLIKA RAHMAYANA",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Praktikum OSK (Periode I) / PSD (Periode II)",
+    "waktu": "7/8",
+    "ruang": "Lab J1 (Online)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "(I) OSK: 12 Okt 2026 | (II) PSD: 16 Nov 2026"
+   }
+  ],
+  "2IA15": [
+   {
+    "hari": "Senin",
+    "matkul": "Komputasi Big Data",
+    "waktu": "-",
+    "ruang": "UGTV",
+    "dosen": "TEAM TEACHING",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Senin",
+    "matkul": "Praktikum Struktur Data (SD)",
+    "waktu": "9/10",
+    "ruang": "Lab J1 (Online)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Selasa",
+    "matkul": "Praktikum Algoritma & Pemrograman 3A (PAP3A)",
+    "waktu": "1/2",
+    "ruang": "Lab J322 (Offline)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Selasa",
+    "matkul": "Praktikum Algoritma & Pemrograman 3B (PAP3B)",
+    "waktu": "5/6",
+    "ruang": "Lab J322 (Offline)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "Berlaku mulai 12 Okt 2026"
+   },
+   {
+    "hari": "Rabu",
+    "matkul": "Informatika Kesehatan",
+    "waktu": "1/2",
+    "ruang": "J1212",
+    "dosen": "WAHYUNIA LIKHAYATI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Rabu",
+    "matkul": "Pengantar Sains Data",
+    "waktu": "5/6",
+    "ruang": "J1511",
+    "dosen": "WIWIED WIDIYANINGSIH",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Rabu",
+    "matkul": "Algoritma & Pemrograman 3",
+    "waktu": "7/8",
+    "ruang": "J1511",
+    "dosen": "DEWI ANDRYANI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Matematika Informatika 3",
+    "waktu": "1/2/3",
+    "ruang": "J1312",
+    "dosen": "ILMIYATI SARI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Struktur Data",
+    "waktu": "5/6/7",
+    "ruang": "J1312",
+    "dosen": "YENI SETIANI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Kamis",
+    "matkul": "Statistika 1",
+    "waktu": "8/9/10",
+    "ruang": "J1312",
+    "dosen": "SUZANNA LAMRIA SIREGAR",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Legal Aspek Produk TI&Komunikasi",
+    "waktu": "1/2",
+    "ruang": "J118",
+    "dosen": "DEWI SUPARWATI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Organisasi Sistem Komputer",
+    "waktu": "3/4",
+    "ruang": "J118",
+    "dosen": "BAMBANG YULIANTO",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Jum'at",
+    "matkul": "Matematika Lanjut 1",
+    "waktu": "7/8/9",
+    "ruang": "J1319",
+    "dosen": "FENI ANDRIANI",
+    "tipe": "Teori"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Praktikum OSK (Periode I) / PSD (Periode II)",
+    "waktu": "1/2",
+    "ruang": "Lab J1 (Online)",
+    "dosen": "TIM ASISTEN LAB",
+    "tipe": "Praktikum Lab",
+    "catatan": "(I) OSK: 12 Okt 2026 | (II) PSD: 16 Nov 2026"
+   },
+   {
+    "hari": "Sabtu",
+    "matkul": "Praktikum Komputasi Big Data",
+    "waktu": "6/7",
+    "ruang": "Lab. J323",
+    "dosen": "TIM DOSEN",
+    "tipe": "Praktikum Big Data"
+   }
+  ]
+ },
+ "jamKuliah": {
+  "1": "07.30 - 08.30",
+  "2": "08.30 - 09.30",
+  "3": "09.30 - 10.30",
+  "4": "10.30 - 11.30",
+  "5": "11.30 - 12.30",
+  "6": "12.30 - 13.30",
+  "7": "13.30 - 14.30",
+  "8": "14.30 - 15.30",
+  "9": "15.30 - 16.30",
+  "10": "16.30 - 17.30"
+ },
+ "praktikumBigData": {
+  "title": "Praktikum Komputasi Big Data",
+  "linkDGX": "https://hypercomputation-hub.gunadarma.ac.id/fti",
+  "modas": {
+   "handsOn": {
+    "nama": "MODA HANDS-ON",
+    "deskripsi": "Mengakses sistem DGX dan melakukan praktikum langsung dalam mesin DGX A-100.",
+    "link": "https://hypercomputation-hub.gunadarma.ac.id/fti",
+    "pertemuan": [
+     {
+      "pertemuan": 1,
+      "rentang": "28 September - 03 Oktober 2026",
+      "startDate": "2026-09-28",
+      "endDate": "2026-10-03"
+     },
+     {
+      "pertemuan": 3,
+      "rentang": "12 Oktober - 17 Oktober 2026",
+      "startDate": "2026-10-12",
+      "endDate": "2026-10-17"
+     },
+     {
+      "pertemuan": 5,
+      "rentang": "26 Oktober - 31 Oktober 2026",
+      "startDate": "2026-10-26",
+      "endDate": "2026-10-31"
+     },
+     {
+      "pertemuan": 7,
+      "rentang": "09 November - 14 November 2026",
+      "startDate": "2026-11-09",
+      "endDate": "2026-11-14"
+     }
+    ]
+   },
+   "selfStudy": {
+    "nama": "MODA SELF STUDY",
+    "deskripsi": "Menjalankan program pada perangkat masing-masing melalui materi platform Virtual Class (V-Class).",
+    "pertemuan": [
+     {
+      "pertemuan": 2,
+      "rentang": "05 Oktober - 10 Oktober 2026",
+      "startDate": "2026-10-05",
+      "endDate": "2026-10-10"
+     },
+     {
+      "pertemuan": 4,
+      "rentang": "19 Oktober - 24 Oktober 2026",
+      "startDate": "2026-10-19",
+      "endDate": "2026-10-24"
+     },
+     {
+      "pertemuan": 6,
+      "rentang": "02 November - 07 November 2026",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-07"
+     },
+     {
+      "pertemuan": 8,
+      "rentang": "16 November - 21 November 2026",
+      "startDate": "2026-11-16",
+      "endDate": "2026-11-21"
+     }
+    ]
+   }
+  },
+  "jadwalKelas": {
+   "2IA13": {
+    "hari": "Kamis",
+    "waktu": "3/4",
+    "ruang": "Lab. J323",
+    "dosen": "TIM DOSEN"
+   },
+   "2IA14": {
+    "hari": "Jum'at",
+    "waktu": "8/9",
+    "ruang": "Lab. J323",
+    "dosen": "TIM DOSEN"
+   },
+   "2IA15": {
+    "hari": "Sabtu",
+    "waktu": "6/7",
+    "ruang": "Lab. J323",
+    "dosen": "TIM DOSEN"
+   }
+  },
+  "praktikumTambahan": {
+   "judul": "Praktikum Tambahan Pertemuan 9 dan 10",
+   "sumber": "https://www.praktikum-hpc.gunadarma.ac.id/berita",
+   "dicek": "2026-11-23",
+   "pertemuan9": {
+    "rentang": "23-26 November 2026",
+    "moda": "HANDS-ON",
+    "untuk": "Kelas SOSHUM hands on M2 Senin 05 Okt 2026 sesi 1, dan seluruh kelas rumpun TEKREK (FIKTI, FTSP, FIKF, FTI selain Informatika) yang belum melaksanakan praktikum minggu pertama 28 Sep-03 Okt 2026"
+   },
+   "pertemuan10": {
+    "rentang": "30 November-05 Desember 2026",
+    "untuk": "Kelas SOSHUM hands on M6 Senin 02 Nov 2026 sesi 1, dan kelas TEKREK hands on M7 Senin 09 Nov 2026 sesi 1"
+   },
+   "catatan": "Kelas 2IA13, 2IA14 dan 2IA15 tidak termasuk tambahan ini: Informatika dikecualikan dari TEKREK tambahan, hands on M7 kelas ini jatuh Kamis/Jumat/Sabtu, dan M2/M6 kelas ini moda self study."
+  }
+ },
+ "praktikumInformatika": {
+  "judul": "Jadwal Praktikum Semester PTA 2026/2027",
+  "institusi": "Laboratorium Informatika Universitas Gunadarma",
+  "terakhirDicek": "2026-11-23",
+  "sumber": "https://iflab.gunadarma.ac.id/uploads/jadwal/jadwal_kalimalang.pdf",
+  "keteranganPeriode": {
+   "periode1": "Berlaku mulai 12 Oktober 2026 (PAP1, PAP3A, PAP3B, AP, DKP, RPL2, IMK, PTKI, SD, OSK, JK, PAA, TK, GK)",
+   "periode2": "Berlaku mulai 16 November 2026 (PW, MI1, PSD, KA, SBD1)"
+  },
+  "shiftLab": {
+   "1": {
+    "jam": "07.30 - 09.30",
+    "shiftKuliah": "1/2"
+   },
+   "2": {
+    "jam": "09.30 - 11.30",
+    "shiftKuliah": "3/4"
+   },
+   "3": {
+    "jam": "11.30 - 13.30",
+    "shiftKuliah": "5/6"
+   },
+   "4": {
+    "jam": "13.30 - 15.30",
+    "shiftKuliah": "7/8"
+   },
+   "5": {
+    "jam": "15.30 - 17.30",
+    "shiftKuliah": "9/10"
+   }
+  },
+  "ruangan": {
+   "J322": {
+    "kode": "J322",
+    "nama": "LAB J322 (Offline)",
+    "tipe": "Offline",
+    "catatan": "(I) PAP1, PAP3A, PAP3B, AP, RPL2, IMK Mulai 12 Okt 2026 | (II) PW Mulai 16 Nov 2026",
+    "jadwal": {
+     "Senin": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "(I) IMK / (II) PW",
+       "kelas": "3IA20",
+       "periode1": "IMK",
+       "periode2": "PW"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "PAP1",
+       "kelas": "1IA11"
+      },
+      {
+       "shift": 3,
+       "jam": "11.30-13.30",
+       "matkul": "DKP",
+       "kelas": "1ID07"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "DKP",
+       "kelas": "1ID08"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "RPL2",
+       "kelas": "4IA20"
+      }
+     ],
+     "Selasa": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "PAP3A",
+       "kelas": "2IA15"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "PAP1",
+       "kelas": "1IA10"
+      },
+      {
+       "shift": 3,
+       "jam": "11.30-13.30",
+       "matkul": "PAP3B",
+       "kelas": "2IA15"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "DKP",
+       "kelas": "1IC05"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "AP",
+       "kelas": "4IB02B"
+      }
+     ],
+     "Rabu": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "(I) IMK / (II) PW",
+       "kelas": "3IA16",
+       "periode1": "IMK",
+       "periode2": "PW"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "PAP3A",
+       "kelas": "2IA14"
+      },
+      {
+       "shift": 3,
+       "jam": "11.30-13.30",
+       "matkul": "AP",
+       "kelas": "1IB04"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "PAP3B",
+       "kelas": "2IA14"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "AP1",
+       "kelas": "2IB04"
+      }
+     ],
+     "Kamis": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "PAP2A",
+       "kelas": "2IA13"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "PAP2B",
+       "kelas": "2IA13"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "RPL2",
+       "kelas": "4IA23"
+      }
+     ],
+     "Jumat": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "RPL2",
+       "kelas": "4IA24"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "RPL2",
+       "kelas": "4IA19"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "RPL2",
+       "kelas": "4IA21"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "RPL2",
+       "kelas": "4IA22"
+      }
+     ],
+     "Sabtu": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "(I) IMK / (II) PW",
+       "kelas": "3IA19",
+       "periode1": "IMK",
+       "periode2": "PW"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "AP",
+       "kelas": "4IB02A"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "(I) IMK / (II) PW",
+       "kelas": "3IA18",
+       "periode1": "IMK",
+       "periode2": "PW"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "(I) IMK / (II) PW",
+       "kelas": "3IA17",
+       "periode1": "IMK",
+       "periode2": "PW"
+      }
+     ]
+    }
+   },
+   "J1": {
+    "kode": "J1",
+    "nama": "LAB J1 (Online)",
+    "tipe": "Online",
+    "catatan": "(I) PTKI, SD, OSK, JK, PAA, TK Mulai 12 Okt 2026 | (II) MI1, PSD, KA, SBD1 Mulai 16 Nov 2026",
+    "jadwal": {
+     "Senin": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "SD",
+       "kelas": "2IA13"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "(I) JK / (II) SBD1",
+       "kelas": "3IA17",
+       "periode1": "JK",
+       "periode2": "SBD1"
+      },
+      {
+       "shift": 3,
+       "jam": "11.30-13.30",
+       "matkul": "TK",
+       "kelas": "4IA23"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "(I) JK / (II) SBD1",
+       "kelas": "3IA18",
+       "periode1": "JK",
+       "periode2": "SBD1"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "SD",
+       "kelas": "2IA15"
+      }
+     ],
+     "Selasa": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "(I) PTKI / (II) MI1",
+       "kelas": "1IA11",
+       "periode1": "PTKI",
+       "periode2": "MI1"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "(I) PAA / (II) KA",
+       "kelas": "3IA20",
+       "periode1": "PAA",
+       "periode2": "KA"
+      },
+      {
+       "shift": 3,
+       "jam": "11.30-13.30",
+       "matkul": "TK",
+       "kelas": "4IA19"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "TK",
+       "kelas": "4IA20"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "TK",
+       "kelas": "4IA21"
+      }
+     ],
+     "Rabu": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "(I) PAA / (II) KA",
+       "kelas": "3IA18",
+       "periode1": "PAA",
+       "periode2": "KA"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "(I) PAA / (II) KA",
+       "kelas": "3IA17",
+       "periode1": "PAA",
+       "periode2": "KA"
+      },
+      {
+       "shift": 3,
+       "jam": "11.30-13.30",
+       "matkul": "(I) PAA / (II) KA",
+       "kelas": "3IA16",
+       "periode1": "PAA",
+       "periode2": "KA"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "(I) JK / (II) SBD1",
+       "kelas": "3IA19",
+       "periode1": "JK",
+       "periode2": "SBD1"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "(I) JK / (II) SBD1",
+       "kelas": "3IA20",
+       "periode1": "JK",
+       "periode2": "SBD1"
+      }
+     ],
+     "Kamis": [],
+     "Jumat": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "SD",
+       "kelas": "2IA14"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "(I) PTKI / (II) MI",
+       "kelas": "1IA10",
+       "periode1": "PTKI",
+       "periode2": "MI"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "(I) PAA / (II) KA",
+       "kelas": "3IA19",
+       "periode1": "PAA",
+       "periode2": "KA"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "(I) OSK / (II) PSD",
+       "kelas": "2IA13",
+       "periode1": "OSK",
+       "periode2": "PSD"
+      }
+     ],
+     "Sabtu": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "(I) OSK / (II) PSD",
+       "kelas": "2IA15",
+       "periode1": "OSK",
+       "periode2": "PSD"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "(I) JK / (II) SBD1",
+       "kelas": "3IA16",
+       "periode1": "JK",
+       "periode2": "SBD1"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "(I) OSK / (II) PSD",
+       "kelas": "2IA14",
+       "periode1": "OSK",
+       "periode2": "PSD"
+      }
+     ]
+    }
+   },
+   "ONLINE": {
+    "kode": "ONLINE",
+    "nama": "LAB ONLINE (Online)",
+    "tipe": "Online",
+    "catatan": "(I) GK, TK Mulai 12 Okt 2026",
+    "jadwal": {
+     "Senin": [
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "GK",
+       "kelas": "3IA19"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "TK",
+       "kelas": "4IA24"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "TK",
+       "kelas": "4IA22"
+      }
+     ],
+     "Selasa": [],
+     "Rabu": [],
+     "Kamis": [],
+     "Jumat": [
+      {
+       "shift": 1,
+       "jam": "07.30-09.30",
+       "matkul": "GK",
+       "kelas": "3IA16"
+      },
+      {
+       "shift": 2,
+       "jam": "09.30-11.30",
+       "matkul": "GK",
+       "kelas": "3IA17"
+      },
+      {
+       "shift": 4,
+       "jam": "13.30-15.30",
+       "matkul": "GK",
+       "kelas": "3IA18"
+      },
+      {
+       "shift": 5,
+       "jam": "15.30-17.30",
+       "matkul": "GK",
+       "kelas": "3IA20"
+      }
+     ],
+     "Sabtu": []
+    }
+   }
+  },
+  "jadwalKelas": {
+   "2IA13": [
+    {
+     "hari": "Senin",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "Praktikum Struktur Data (SD)",
+     "ruang": "Lab J1 (Online)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Kamis",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "Praktikum Algoritma & Pemrograman 2A (PAP2A)",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Kamis",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "Praktikum Algoritma & Pemrograman 2B (PAP2B)",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "Praktikum OSK (Periode I) / PSD (Periode II)",
+     "ruang": "Lab J1 (Online)",
+     "periode": "OSK: 12 Okt 2026 | PSD: 16 Nov 2026"
+    }
+   ],
+   "2IA14": [
+    {
+     "hari": "Rabu",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "Praktikum Algoritma & Pemrograman 3A (PAP3A)",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Rabu",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "Praktikum Algoritma & Pemrograman 3B (PAP3B)",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "Praktikum Struktur Data (SD)",
+     "ruang": "Lab J1 (Online)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Sabtu",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "Praktikum OSK (Periode I) / PSD (Periode II)",
+     "ruang": "Lab J1 (Online)",
+     "periode": "OSK: 12 Okt 2026 | PSD: 16 Nov 2026"
+    }
+   ],
+   "2IA15": [
+    {
+     "hari": "Senin",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "Praktikum Struktur Data (SD)",
+     "ruang": "Lab J1 (Online)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Selasa",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "Praktikum Algoritma & Pemrograman 3A (PAP3A)",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Selasa",
+     "shift": 3,
+     "jam": "11.30 - 13.30 WIB",
+     "shiftKuliah": "5/6",
+     "matkul": "Praktikum Algoritma & Pemrograman 3B (PAP3B)",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Sabtu",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "Praktikum OSK (Periode I) / PSD (Periode II)",
+     "ruang": "Lab J1 (Online)",
+     "periode": "OSK: 12 Okt 2026 | PSD: 16 Nov 2026"
+    }
+   ],
+   "1IA10": [
+    {
+     "hari": "Selasa",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "PAP1",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "(I) PTKI / (II) MI",
+     "ruang": "Lab J1 (Online)",
+     "periode": "PTKI: 12 Okt 2026 | MI: 16 Nov 2026"
+    }
+   ],
+   "1IA11": [
+    {
+     "hari": "Senin",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "PAP1",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Selasa",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "(I) PTKI / (II) MI1",
+     "ruang": "Lab J1 (Online)",
+     "periode": "PTKI: 12 Okt 2026 | MI1: 16 Nov 2026"
+    }
+   ],
+   "1IB04": [
+    {
+     "hari": "Rabu",
+     "shift": 3,
+     "jam": "11.30 - 13.30 WIB",
+     "shiftKuliah": "5/6",
+     "matkul": "AP",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "1IC05": [
+    {
+     "hari": "Selasa",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "DKP",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "1ID07": [
+    {
+     "hari": "Senin",
+     "shift": 3,
+     "jam": "11.30 - 13.30 WIB",
+     "shiftKuliah": "5/6",
+     "matkul": "DKP",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "1ID08": [
+    {
+     "hari": "Senin",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "DKP",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "2IB04": [
+    {
+     "hari": "Rabu",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "AP1",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "3IA16": [
+    {
+     "hari": "Rabu",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "(I) IMK / (II) PW",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "IMK: 12 Okt 2026 | PW: 16 Nov 2026"
+    },
+    {
+     "hari": "Rabu",
+     "shift": 3,
+     "jam": "11.30 - 13.30 WIB",
+     "shiftKuliah": "5/6",
+     "matkul": "(I) PAA / (II) KA",
+     "ruang": "Lab J1 (Online)",
+     "periode": "PAA: 12 Okt 2026 | KA: 16 Nov 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "GK",
+     "ruang": "LAB ONLINE",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Sabtu",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "(I) JK / (II) SBD1",
+     "ruang": "Lab J1 (Online)",
+     "periode": "JK: 12 Okt 2026 | SBD1: 16 Nov 2026"
+    }
+   ],
+   "3IA17": [
+    {
+     "hari": "Senin",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "(I) JK / (II) SBD1",
+     "ruang": "Lab J1 (Online)",
+     "periode": "JK: 12 Okt 2026 | SBD1: 16 Nov 2026"
+    },
+    {
+     "hari": "Rabu",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "(I) PAA / (II) KA",
+     "ruang": "Lab J1 (Online)",
+     "periode": "PAA: 12 Okt 2026 | KA: 16 Nov 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "GK",
+     "ruang": "LAB ONLINE",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Sabtu",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "(I) IMK / (II) PW",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "IMK: 12 Okt 2026 | PW: 16 Nov 2026"
+    }
+   ],
+   "3IA18": [
+    {
+     "hari": "Senin",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "(I) JK / (II) SBD1",
+     "ruang": "Lab J1 (Online)",
+     "periode": "JK: 12 Okt 2026 | SBD1: 16 Nov 2026"
+    },
+    {
+     "hari": "Rabu",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "(I) PAA / (II) KA",
+     "ruang": "Lab J1 (Online)",
+     "periode": "PAA: 12 Okt 2026 | KA: 16 Nov 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "GK",
+     "ruang": "LAB ONLINE",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Sabtu",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "(I) IMK / (II) PW",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "IMK: 12 Okt 2026 | PW: 16 Nov 2026"
+    }
+   ],
+   "3IA19": [
+    {
+     "hari": "Senin",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "GK",
+     "ruang": "LAB ONLINE",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Rabu",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "(I) JK / (II) SBD1",
+     "ruang": "Lab J1 (Online)",
+     "periode": "JK: 12 Okt 2026 | SBD1: 16 Nov 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "(I) PAA / (II) KA",
+     "ruang": "Lab J1 (Online)",
+     "periode": "PAA: 12 Okt 2026 | KA: 16 Nov 2026"
+    },
+    {
+     "hari": "Sabtu",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "(I) IMK / (II) PW",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "IMK: 12 Okt 2026 | PW: 16 Nov 2026"
+    }
+   ],
+   "3IA20": [
+    {
+     "hari": "Senin",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "(I) IMK / (II) PW",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "IMK: 12 Okt 2026 | PW: 16 Nov 2026"
+    },
+    {
+     "hari": "Selasa",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "(I) PAA / (II) KA",
+     "ruang": "Lab J1 (Online)",
+     "periode": "PAA: 12 Okt 2026 | KA: 16 Nov 2026"
+    },
+    {
+     "hari": "Rabu",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "(I) JK / (II) SBD1",
+     "ruang": "Lab J1 (Online)",
+     "periode": "JK: 12 Okt 2026 | SBD1: 16 Nov 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "GK",
+     "ruang": "LAB ONLINE",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IA19": [
+    {
+     "hari": "Selasa",
+     "shift": 3,
+     "jam": "11.30 - 13.30 WIB",
+     "shiftKuliah": "5/6",
+     "matkul": "TK",
+     "ruang": "Lab J1 (Online)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "RPL2",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IA20": [
+    {
+     "hari": "Senin",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "RPL2",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Selasa",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "TK",
+     "ruang": "Lab J1 (Online)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IA21": [
+    {
+     "hari": "Selasa",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "TK",
+     "ruang": "Lab J1 (Online)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "RPL2",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IA22": [
+    {
+     "hari": "Senin",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "TK",
+     "ruang": "LAB ONLINE",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "RPL2",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IA23": [
+    {
+     "hari": "Senin",
+     "shift": 3,
+     "jam": "11.30 - 13.30 WIB",
+     "shiftKuliah": "5/6",
+     "matkul": "TK",
+     "ruang": "Lab J1 (Online)",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Kamis",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "RPL2",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IA24": [
+    {
+     "hari": "Senin",
+     "shift": 4,
+     "jam": "13.30 - 15.30 WIB",
+     "shiftKuliah": "7/8",
+     "matkul": "TK",
+     "ruang": "LAB ONLINE",
+     "periode": "Mulai 12 Okt 2026"
+    },
+    {
+     "hari": "Jum'at",
+     "shift": 1,
+     "jam": "07.30 - 09.30 WIB",
+     "shiftKuliah": "1/2",
+     "matkul": "RPL2",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IB02A": [
+    {
+     "hari": "Sabtu",
+     "shift": 2,
+     "jam": "09.30 - 11.30 WIB",
+     "shiftKuliah": "3/4",
+     "matkul": "AP",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ],
+   "4IB02B": [
+    {
+     "hari": "Selasa",
+     "shift": 5,
+     "jam": "15.30 - 17.30 WIB",
+     "shiftKuliah": "9/10",
+     "matkul": "AP",
+     "ruang": "Lab J322 (Offline)",
+     "periode": "Mulai 12 Okt 2026"
+    }
+   ]
+  }
+ },
+ "lepkom": {
+  "judul": "Jadwal Kursus LEPKOM PTA 2026/2027",
+  "institusi": "LEPKOM Universitas Gunadarma",
+  "sumber": "https://vm.lepkom.gunadarma.ac.id/JadwalPraktikan",
+  "diperbarui": "2026-11-23",
+  "sesiKursus": {
+   "Senin-Kamis, Sabtu": {
+    "0": "07.30-10.00",
+    "1": "10.00-12.30",
+    "2": "13.00-15.30",
+    "3": "15.45-18.15",
+    "4": "18.30-21.00"
+   },
+   "Jumat": {
+    "0": "07.00-09.00",
+    "1": "09.00-11.30",
+    "2": "13.30-16.00",
+    "3": "16.00-18.30",
+    "4": "18.30-21.00"
+   }
+  },
+  "jadwalKelas": {
+   "2IA13": [
+    {
+     "kursus": "Introduction to Web Programming Language",
+     "kode": "2IWPR271123K",
+     "hari": "Senin",
+     "ruang": "122",
+     "sesi": "3",
+     "jam": "15.45-18.15",
+     "lokasi": "Kalimalang (Kampus J5)",
+     "kategori": "REGULER / KULIAH"
+    }
+   ],
+   "2IA14": [
+    {
+     "kursus": "Introduction to Web Programming Language",
+     "kode": "2IWPR271120K",
+     "hari": "Senin",
+     "ruang": "122",
+     "sesi": "0",
+     "jam": "07.30-10.00",
+     "lokasi": "Kalimalang (Kampus J5)",
+     "kategori": "REGULER / KULIAH"
+    }
+   ],
+   "2IA15": [
+    {
+     "kursus": "Introduction to Web Programming Language",
+     "kode": "2IWPR271130K",
+     "hari": "Senin",
+     "ruang": "124",
+     "sesi": "0",
+     "jam": "07.30-10.00",
+     "lokasi": "Kalimalang (Kampus J5)",
+     "kategori": "REGULER / KULIAH"
+    }
+   ]
+  },
+  "semester": "PTA 2026/2027"
+ }
+}

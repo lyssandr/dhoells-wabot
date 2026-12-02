@@ -1,24 +1,29 @@
 node_modules/
+session/
 auth_info_baileys/
 .env
 *.bak
 *.bak2
 *.backup
+*.log
 temp_audio/
-player_data.json
-guild_data.json
-marketplace.json
-bounty_data.json
-banned_users.json
-admin_users.json
-sessions_*.json
-error.log
 *.db
 *.db-wal
 *.db-shm
-database/*.db*
-
-# Education content — user-provided, not for public repo
-jadwal/
-Modul Fisika/
+src/database/*.json
+!src/database/jadwalData.json
+src/database/viewonce-cache/
+src/database/academic/
+src/database/chat-requests/
+src/database/chat-results/
+src/database/image-requests/
+src/database/image-results/
+src/database/voice-requests/
+src/database/voice-results/
 MATKUL/
+MATKUL 2IA13/
+MATKUL 2IA14/
+MATKUL 2IA15/
+assets/*.mp3
+assets/*.opus
+logs/
